@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Rishabh Mishra 👋
 
-<!--
-**rkm0078/rkm0078** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Developer
 
-Here are some ideas to get you started:
+## Tech Stack
+- Java
+- Python
+- Android SDK
+- XML
+- Firebase
+- REST APIs
+- Cloudinary
+- Git & GitHub
+- Generative AI
+- Google Gemini API
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### 📱 HaloChat
+Real-time Android messaging application with Firebase Authentication, Realtime Database, Cloudinary media uploads, friend requests, and push notifications.
+
+### 🤖 Real-Time Knowledge Model GENAI
+AI-powered chatbot using Google Gemini API and Streamlit with session-based conversations.
+
+### 🔧 Repair Cost Prediction Tool
+Machine learning project for predicting home appliance repair costs.
+
+📫 Email: rishabhm0078@gmail.com
+🔗 LinkedIn: https://linkedin.com/in/rishabh-mishra-cse
